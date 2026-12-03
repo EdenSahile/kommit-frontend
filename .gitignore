@@ -24,3 +24,12 @@ playwright/.cache/
 
 # Handoffs (notes de session locales)
 handoffs/
+
+# Skills globaux liés par symlink vers ~/.claude, non portables
+.claude/skills/delete-sessions
+.claude/skills/handoff
+.claude/skills/notion
+.claude/skills/recap
+.claude/skills/recover-sessions
+.claude/skills/ship
+.claude/skills/start-ticket
