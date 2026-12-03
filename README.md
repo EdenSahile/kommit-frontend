@@ -48,7 +48,7 @@ Treize règles dans `.claude/rules/` fixent les conventions : architecture, nomm
 
 | Suite | Volume | Portée |
 |---|---|---|
-| Playwright | **32 tests, 9 fichiers** | Parcours réels : accueil, navigation, inscription, connexion, déconnexion, session expirée, unicité des emails insensible à la casse et aux espaces, états désactivés et de chargement des boutons, toasts d'arrivée |
+| Playwright | **34 tests, 11 fichiers** | Parcours réels : accueil, navigation, inscription, connexion, déconnexion, session expirée, unicité des emails insensible à la casse et aux espaces, états désactivés et de chargement des boutons, toasts d'arrivée |
 | Vitest | **57 tests, 8 fichiers** | Logique métier pure (validation, état de formulaire, ciblage des erreurs) et client d'API |
 
 La logique métier est testée **sans rendu** par défaut. Un composant n'est rendu que dans deux cas : un comportement inséparable du rendu, ou le câblage d'un flux hors parcours critique. Ce qu'une librairie garantit déjà n'est pas retesté.
